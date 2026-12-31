@@ -1,0 +1,1332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AZI Construction Co. | AZI Foundations. Lasting Results.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <style>
+    :root {
+      --orange: #c56e48;
+      --orange-dark: #a85a38;
+      --orange-light: #d4835f;
+      --dark: #1b2b38;
+      --dark-2: #243442;
+      --cream: #f9f5f0;
+      --cream-2: #f3ebe3;
+      --text: #2c3e50;
+      --text-light: #5a6a7a;
+      --white: #ffffff;
+      --shadow: 0 10px 40px rgba(27, 43, 56, 0.08);
+      --radius: 6px;
+      --transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--text);
+      background: var(--cream);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ========== TOP BAR ========== */
+    .top-bar {
+      background: var(--dark);
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 13px;
+      padding: 10px 0;
+    }
+
+    .top-bar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .top-bar-left {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .top-bar-left span {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .top-bar-left i {
+      color: var(--orange);
+      font-size: 12px;
+    }
+
+    .top-bar-right {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 14px;
+    }
+
+    .social-links a {
+      color: rgba(255, 255, 255, 0.75);
+      transition: var(--transition);
+      font-size: 14px;
+    }
+
+    .social-links a:hover {
+      color: var(--orange);
+    }
+
+    .btn-quote {
+      background: var(--orange);
+      color: white;
+      padding: 8px 20px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      border-radius: 3px;
+      transition: var(--transition);
+    }
+
+    .btn-quote:hover {
+      background: var(--orange-dark);
+    }
+
+    /* ========== HEADER / NAV ========== */
+    .header {
+      background: var(--white);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 20px rgba(0, 0, 0, 0.06);
+      transition: var(--transition);
+    }
+
+    .header.scrolled {
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .nav-wrapper {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-icon {
+      width: 38px;
+      height: 48px;
+      object-fit: contain;
+      display: block;
+      flex-shrink: 0;
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .logo-text strong {
+      font-family: 'Oswald', sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: var(--dark);
+      line-height: 1.1;
+    }
+
+    .logo-text span {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 2px;
+      color: var(--orange);
+      text-transform: uppercase;
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .nav-menu a {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--dark);
+      position: relative;
+      transition: var(--transition);
+      padding: 4px 0;
+    }
+
+    .nav-menu a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--orange);
+      transition: var(--transition);
+    }
+
+    .nav-menu a:hover,
+    .nav-menu a.active {
+      color: var(--orange);
+    }
+
+    .nav-menu a:hover::after,
+    .nav-menu a.active::after {
+      width: 100%;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .search-btn {
+      width: 40px;
+      height: 40px;
+      border: none;
+      background: transparent;
+      color: var(--dark);
+      font-size: 16px;
+      cursor: pointer;
+      transition: var(--transition);
+      border-radius: 50%;
+    }
+
+    .search-btn:hover {
+      background: var(--cream);
+      color: var(--orange);
+    }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 8px;
+      background: none;
+      border: none;
+    }
+
+    .hamburger span {
+      width: 24px;
+      height: 2px;
+      background: var(--dark);
+      transition: var(--transition);
+    }
+
+    /* ========== HERO ========== */
+    .hero {
+      position: relative;
+      height: 620px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .hero-slider {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+
+    .hero-slide {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      opacity: 0;
+      transform: scale(1.08);
+      transition: opacity 1.2s ease, transform 6s ease;
+      z-index: 0;
+    }
+
+    .hero-slide.active {
+      opacity: 1;
+      transform: scale(1);
+      z-index: 1;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(15, 20, 25, 0.78) 0%, rgba(15, 20, 25, 0.45) 50%, rgba(15, 20, 25, 0.2) 100%);
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .hero-dots {
+      position: absolute;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 10px;
+      z-index: 5;
+    }
+
+    .hero-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.4);
+      border: none;
+      cursor: pointer;
+      transition: var(--transition);
+      padding: 0;
+    }
+
+    .hero-dot.active,
+    .hero-dot:hover {
+      background: var(--orange);
+      transform: scale(1.2);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 4;
+      color: white;
+      max-width: 580px;
+    }
+
+    .hero-label {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.8);
+      margin-bottom: 16px;
+      position: relative;
+      padding-left: 40px;
+    }
+
+    .hero-label::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 50%;
+      width: 28px;
+      height: 2px;
+      background: var(--orange);
+    }
+
+    .hero-title {
+      font-family: 'Oswald', sans-serif;
+      font-size: clamp(42px, 6vw, 64px);
+      font-weight: 700;
+      line-height: 1.1;
+      margin-bottom: 28px;
+      text-transform: uppercase;
+    }
+
+    .hero-title .orange {
+      color: var(--orange);
+      display: block;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--orange);
+      color: white;
+      padding: 14px 28px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      border-radius: 3px;
+      transition: var(--transition);
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      background: var(--orange-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(197, 110, 72, 0.4);
+    }
+
+    .btn-primary i {
+      font-size: 12px;
+      transition: var(--transition);
+    }
+
+    .btn-primary:hover i {
+      transform: translateX(4px);
+    }
+
+    .hero-arrows {
+      position: absolute;
+      bottom: 40px;
+      right: 40px;
+      display: flex;
+      gap: 12px;
+      z-index: 5;
+    }
+
+    .hero-arrow {
+      width: 48px;
+      height: 48px;
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(4px);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: var(--transition);
+      border-radius: 3px;
+    }
+
+    .hero-arrow:hover {
+      background: var(--orange);
+      border-color: var(--orange);
+    }
+
+    /* ========== FEATURES ========== */
+    .features {
+      background: var(--white);
+      padding: 50px 0;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px;
+    }
+
+    .feature-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 14px;
+    }
+
+    .feature-icon {
+      width: 56px;
+      height: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      color: var(--dark);
+      position: relative;
+    }
+
+    .feature-icon::after {
+      content: '';
+      position: absolute;
+      bottom: -6px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 28px;
+      height: 2px;
+      background: var(--orange);
+    }
+
+    .feature-item h3 {
+      font-family: 'Oswald', sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--dark);
+    }
+
+    /* ========== ABOUT ========== */
+    .about {
+      padding: 90px 0;
+      background: var(--cream);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .about-bg-text {
+      position: absolute;
+      left: -20px;
+      top: 50%;
+      transform: translateY(-50%) rotate(-90deg);
+      font-family: 'Oswald', sans-serif;
+      font-size: 80px;
+      font-weight: 700;
+      color: rgba(27, 43, 56, 0.04);
+      letter-spacing: 8px;
+      white-space: nowrap;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .about-header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .section-title {
+      font-family: 'Oswald', sans-serif;
+      font-size: clamp(28px, 4vw, 36px);
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--dark);
+    }
+
+    .section-title span {
+      color: var(--orange);
+    }
+
+    .about-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0;
+      max-width: 900px;
+      margin: 0 auto;
+      box-shadow: var(--shadow);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .about-card {
+      background: var(--white);
+      padding: 40px 30px;
+      text-align: center;
+      transition: var(--transition);
+      cursor: pointer;
+      border-right: 1px solid rgba(0, 0, 0, 0.06);
+      position: relative;
+    }
+
+    .about-card:last-child {
+      border-right: none;
+    }
+
+    .about-card.active,
+    .about-card:hover {
+      background: var(--orange);
+      color: white;
+    }
+
+    .about-card.active .card-icon,
+    .about-card:hover .card-icon {
+      color: white;
+    }
+
+    .about-card.active h3,
+    .about-card:hover h3 {
+      color: white;
+    }
+
+    .card-icon {
+      font-size: 32px;
+      color: var(--dark);
+      margin-bottom: 18px;
+      transition: var(--transition);
+    }
+
+    .about-card h3 {
+      font-family: 'Oswald', sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--dark);
+      transition: var(--transition);
+    }
+
+    /* ========== SERVICES ========== */
+    .services {
+      padding: 90px 0 100px;
+      background: var(--white);
+      position: relative;
+    }
+
+    .services-header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .services-layout {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 40px;
+      align-items: stretch;
+    }
+
+    .services-worker {
+      position: relative;
+      border-radius: 4px;
+      overflow: hidden;
+      min-height: 420px;
+    }
+
+    .services-worker img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+    }
+
+    .services-worker::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(27, 43, 56, 0.3), transparent 40%);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .service-card {
+      position: relative;
+      height: 200px;
+      border-radius: 4px;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .service-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .service-card:hover img {
+      transform: scale(1.08);
+    }
+
+    .service-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(27, 43, 56, 0.85) 0%, rgba(27, 43, 56, 0.2) 60%, transparent);
+      display: flex;
+      align-items: flex-end;
+      padding: 20px;
+      transition: var(--transition);
+    }
+
+    .service-card:hover .service-overlay {
+      background: linear-gradient(to top, rgba(197, 110, 72, 0.9) 0%, rgba(197, 110, 72, 0.3) 60%, transparent);
+    }
+
+    .service-card h3 {
+      font-family: 'Oswald', sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: white;
+    }
+
+    .services-cta {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    /* ========== BOTTOM BANNER ========== */
+    .bottom-banner {
+      background: var(--dark);
+      padding: 70px 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .bottom-banner::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1920&q=60') center/cover;
+      opacity: 0.15;
+    }
+
+    .bottom-banner .container {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .banner-text h2 {
+      font-family: 'Oswald', sans-serif;
+      font-size: clamp(28px, 4vw, 40px);
+      font-weight: 700;
+      color: white;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      line-height: 1.2;
+    }
+
+    .banner-text h2 span {
+      color: var(--orange);
+    }
+
+    .banner-text p {
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.6);
+      margin-top: 8px;
+      letter-spacing: 1px;
+    }
+
+    .banner-values {
+      display: flex;
+      gap: 30px;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .banner-values span {
+      position: relative;
+    }
+
+    .banner-values span:not(:last-child)::after {
+      content: '/';
+      position: absolute;
+      right: -18px;
+      color: var(--orange);
+    }
+
+    /* ========== FOOTER ========== */
+    .footer {
+      background: #15202b;
+      color: rgba(255, 255, 255, 0.7);
+      padding: 60px 0 30px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+      gap: 40px;
+      margin-bottom: 50px;
+    }
+
+    .footer-brand .logo-text strong {
+      color: white;
+    }
+
+    .footer-brand .logo-icon {
+      filter: invert(1);
+    }
+
+    .footer-brand p {
+      margin-top: 16px;
+      font-size: 14px;
+      line-height: 1.7;
+      max-width: 280px;
+    }
+
+    .footer-col h4 {
+      font-family: 'Oswald', sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: white;
+      margin-bottom: 20px;
+    }
+
+    .footer-col ul li {
+      margin-bottom: 10px;
+    }
+
+    .footer-col ul a {
+      font-size: 14px;
+      transition: var(--transition);
+    }
+
+    .footer-col ul a:hover {
+      color: var(--orange);
+      padding-left: 4px;
+    }
+
+    .footer-contact li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 14px;
+      font-size: 14px;
+    }
+
+    .footer-contact i {
+      color: var(--orange);
+      margin-top: 3px;
+      width: 16px;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding-top: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 13px;
+    }
+
+    /* ========== RESPONSIVE ========== */
+    @media (max-width: 1024px) {
+      .services-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .services-worker {
+        max-height: 320px;
+        min-height: 280px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .top-bar-left {
+        display: none;
+      }
+
+      .nav-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 280px;
+        height: 100vh;
+        background: var(--white);
+        flex-direction: column;
+        padding: 80px 30px 40px;
+        gap: 24px;
+        box-shadow: -10px 0 40px rgba(0, 0, 0, 0.15);
+        transition: right 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        z-index: 999;
+      }
+
+      .nav-menu.open {
+        right: 0;
+      }
+
+      .hamburger {
+        display: flex;
+        z-index: 1001;
+      }
+
+      .hamburger.active span:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 5px);
+      }
+
+      .hamburger.active span:nth-child(2) {
+        opacity: 0;
+      }
+
+      .hamburger.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(5px, -5px);
+      }
+
+      .features-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      .about-cards {
+        grid-template-columns: 1fr;
+      }
+
+      .about-card {
+        border-right: none;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .service-card {
+        height: 180px;
+      }
+
+      .hero {
+        height: 520px;
+      }
+
+      .hero-arrows {
+        display: none;
+      }
+
+      .banner-values {
+        flex-wrap: wrap;
+        gap: 12px 24px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      .about-bg-text {
+        display: none;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-title {
+        font-size: 36px;
+      }
+
+      .top-bar-right {
+        width: 100%;
+        justify-content: space-between;
+      }
+    }
+
+    /* Animations on scroll */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-left">
+        <span><i class="fas fa-map-marker-alt"></i>Aziz Hotak Desabz Kabul Afghanistan</span>
+        <span><i class="fas fa-phone-alt"></i> +93707777777</span>
+      </div>
+      <div class="top-bar-right">
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+        <a href="#contact" class="btn-quote">Get A Quote</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container">
+      <div class="nav-wrapper">
+        <a href="#" class="logo">
+          <img src="logo.png" alt="Stoneway Logo" class="logo-icon" />
+          <div class="logo-text">
+            <strong>AZI</strong>
+            <span>Machinery Co.</span>
+          </div>
+        </a>
+
+        <nav class="nav-menu" id="navMenu">
+          <a href="#home" class="active">Home</a>
+          <a href="#about">Company</a>
+          <a href="#services">Services</a>
+          <a href="#projects">Projects</a>
+          <a href="#team">Team</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button class="search-btn" aria-label="Search"><i class="fas fa-search"></i></button>
+          <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-slider">
+      <div class="hero-slide active" style="background-image: url('slide-1.jpg');"></div>
+      <div class="hero-slide" style="background-image: url('slide-2.jpg');"></div>
+      <div class="hero-slide" style="background-image: url('slide-3.jpg');"></div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-label">Building Since 1998</div>
+        <h1 class="hero-title">
+          Strong Foundations
+          <span class="orange">Lasting Results</span>
+        </h1>
+        <a href="#contact" class="btn-primary">
+          Start A Project <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+    <div class="hero-arrows">
+      <button class="hero-arrow" id="heroPrev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+      <button class="hero-arrow" id="heroNext" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+    </div>
+    <div class="hero-dots" id="heroDots">
+      <button class="hero-dot active" data-index="0" aria-label="Slide 1"></button>
+      <button class="hero-dot" data-index="1" aria-label="Slide 2"></button>
+      <button class="hero-dot" data-index="2" aria-label="Slide 3"></button>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature-item fade-up">
+          <div class="feature-icon"><i class="fas fa-hard-hat"></i></div>
+          <h3>Trusted Work</h3>
+        </div>
+        <div class="feature-item fade-up">
+          <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+          <h3>Built To Last</h3>
+        </div>
+        <div class="feature-item fade-up">
+          <div class="feature-icon"><i class="fas fa-coins"></i></div>
+          <h3>Smart Value</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-bg-text">AZI · PEOPLE · BUILDINGS · COMMUNITIES</div>
+    <div class="container">
+      <div class="about-header fade-up">
+        <h2 class="section-title">About <span>AZI</span></h2>
+      </div>
+      <div class="about-cards fade-up">
+        <div class="about-card">
+          <div class="card-icon"><i class="fas fa-users"></i></div>
+          <h3>Our Story</h3>
+        </div>
+        <div class="about-card active">
+          <div class="card-icon"><i class="fas fa-bullseye"></i></div>
+          <h3>Our Approach</h3>
+        </div>
+        <div class="about-card">
+          <div class="card-icon"><i class="fas fa-medal"></i></div>
+          <h3>Our Standards</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="services-header fade-up">
+        <h2 class="section-title">Our <span>Services</span></h2>
+      </div>
+
+      <div class="services-layout">
+        <div class="services-worker fade-up">
+          <img 
+            src="./img-1.jpg" 
+            alt="Construction professional in safety gear"
+            style="object-position: 25% top;"
+          />
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card fade-up">
+            <img src="./construction.jpg" alt="Construction" />
+            <div class="service-overlay">
+              <h3>Construction</h3>
+            </div>
+          </div>
+          <div class="service-card fade-up">
+            <img src="./heavy-machines.jpg" alt="Renovation" />
+            <div class="service-overlay">
+              <h3>Heavy Machinery</h3>
+            </div>
+          </div>
+          <div class="service-card fade-up">
+            <img src="./planning.jpg" alt="Planning" />
+            <div class="service-overlay">
+              <h3>Planning</h3>
+            </div>
+          </div>
+          <div class="service-card fade-up">
+            <img src="./mining-2.jpg" alt="Concrete Works" />
+            <div class="service-overlay">
+              <h3>Mining Machinery</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="services-cta fade-up">
+        <a href="#contact" class="btn-primary">
+          View Service <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOTTOM BANNER -->
+  <section class="bottom-banner">
+    <div class="container">
+      <div class="banner-text">
+        <h2>Building <span>Better</span><br />From The Ground Up</h2>
+      </div>
+      <div class="banner-values">
+        <span>Quality</span>
+        <span>People</span>
+        <span>Progress</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <img src="logo.png" alt="Stoneway Logo" class="logo-icon" />
+            <div class="logo-text">
+              <strong>AZI</strong>
+              <span>Construction Co.</span>
+            </div>
+          </a>
+          <p>Building strong foundations and lasting results. Trusted by communities across Afghanistan.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#team">Our Team</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Construction</a></li>
+            <li><a href="#services">Renovation</a></li>
+            <li><a href="#services">Planning</a></li>
+            <li><a href="#services">Concrete Works</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-contact">
+          <h4>Contact</h4>
+          <ul>
+            <li><i class="fas fa-map-marker-alt"></i> 1234 Maple Ave, Austin, TX 78701</li>
+            <li><i class="fas fa-phone-alt"></i> +1 (512) 555-0199</li>
+            <li><i class="fas fa-envelope"></i> info@abcd.com</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 AZI Construction Co. All rights reserved.</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Sticky header
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // Mobile menu
+    const hamburger = document.getElementById('hamburger');
+    const navMenu = document.getElementById('navMenu');
+
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('active');
+      navMenu.classList.toggle('open');
+    });
+
+    // Close menu on link click
+    navMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        hamburger.classList.remove('active');
+        navMenu.classList.remove('open');
+      });
+    });
+
+    // Active nav link on scroll
+    const sections = document.querySelectorAll('section[id]');
+    window.addEventListener('scroll', () => {
+      const scrollY = window.pageYOffset;
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 120;
+        const sectionHeight = section.offsetHeight;
+        const sectionId = section.getAttribute('id');
+        const navLink = document.querySelector(`.nav-menu a[href="#${sectionId}"]`);
+        if (navLink) {
+          if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
+            document.querySelectorAll('.nav-menu a').forEach(a => a.classList.remove('active'));
+            navLink.classList.add('active');
+          }
+        }
+      });
+    });
+
+    // About cards interaction
+    document.querySelectorAll('.about-card').forEach(card => {
+      card.addEventListener('click', () => {
+        document.querySelectorAll('.about-card').forEach(c => c.classList.remove('active'));
+        card.classList.add('active');
+      });
+    });
+
+    // Scroll animations
+    const fadeElements = document.querySelectorAll('.fade-up');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+
+    fadeElements.forEach(el => observer.observe(el));
+
+    // Hero automatic image slider
+    const slides = document.querySelectorAll('.hero-slide');
+    const dots = document.querySelectorAll('.hero-dot');
+    const prevBtn = document.getElementById('heroPrev');
+    const nextBtn = document.getElementById('heroNext');
+    let currentSlide = 0;
+    let slideInterval;
+
+    function goToSlide(index) {
+      slides[currentSlide].classList.remove('active');
+      dots[currentSlide].classList.remove('active');
+      currentSlide = (index + slides.length) % slides.length;
+      slides[currentSlide].classList.add('active');
+      dots[currentSlide].classList.add('active');
+    }
+
+    function nextSlide() {
+      goToSlide(currentSlide + 1);
+    }
+
+    function prevSlide() {
+      goToSlide(currentSlide - 1);
+    }
+
+    function startAutoplay() {
+      slideInterval = setInterval(nextSlide, 5000); // change every 5 seconds
+    }
+
+    function stopAutoplay() {
+      clearInterval(slideInterval);
+    }
+
+    // Arrow buttons
+    nextBtn.addEventListener('click', () => {
+      stopAutoplay();
+      nextSlide();
+      startAutoplay();
+    });
+
+    prevBtn.addEventListener('click', () => {
+      stopAutoplay();
+      prevSlide();
+      startAutoplay();
+    });
+
+    // Dot navigation
+    dots.forEach(dot => {
+      dot.addEventListener('click', () => {
+        stopAutoplay();
+        goToSlide(parseInt(dot.dataset.index));
+        startAutoplay();
+      });
+    });
+
+    // Start autoplay
+    startAutoplay();
+
+    // Pause on hover
+    const heroSection = document.querySelector('.hero');
+    heroSection.addEventListener('mouseenter', stopAutoplay);
+    heroSection.addEventListener('mouseleave', startAutoplay);
+  </script>
+</body>
+</html>
